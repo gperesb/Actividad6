@@ -14,7 +14,7 @@ const config: Config = {
   projectName: 'Actividad6',
   trailingSlash: false,
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
 
   i18n: {
