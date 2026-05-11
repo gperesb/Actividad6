@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdocu_project=globalThis.webpackChunkdocu_project||[]).push([[2224],{1976(e,c,a){a.r(c),a.d(c,{default:()=>r});a(6540);var s=a(9139),h=a(4848);function r(){return(0,h.jsxs)(s.A,{children:[(0,h.jsx)("h1",{children:"My React page"}),(0,h.jsx)("p",{children:"This is a React page"})]})}}}]);

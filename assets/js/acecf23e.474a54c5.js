@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdocu_project=globalThis.webpackChunkdocu_project||[]).push([[1903],{9531(o){o.exports=JSON.parse('{"blogBasePath":"/Actividad6/blog","blogTitle":"Blog","authorsListPath":"/Actividad6/blog/authors"}')}}]);

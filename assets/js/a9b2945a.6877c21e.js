@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdocu_project=globalThis.webpackChunkdocu_project||[]).push([[9092],{9026(o){o.exports=JSON.parse('{"metadata":{"permalink":"/Actividad6/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":5,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdocu_project=globalThis.webpackChunkdocu_project||[]).push([[6402],{6402(c,e,r){r.d(e,{createArchitectureServices:()=>t.S});var t=r(5016);r(9302)}}]);
